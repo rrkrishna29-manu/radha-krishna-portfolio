@@ -14,7 +14,7 @@ import { Reveal } from '../components/Reveal'
 import { useProjects } from '../lib/projects'
 import { usePageMeta } from '../lib/usePageMeta'
 import { scrollToId } from '../components/Header'
-
+import { MobileApp } from '../components/MobileApp'
 export default function Home({ ready }: { ready: boolean }) {
   const { projects } = useProjects()
   const [cat, setCat] = useState<CatFilter>('all')
@@ -47,6 +47,7 @@ export default function Home({ ready }: { ready: boolean }) {
       <Experience />
       <Skills />
       <Showreel />
+      <MobileApp />
       <ResumeSection />
       <Contact />
     </main>
